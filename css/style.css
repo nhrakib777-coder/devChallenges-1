@@ -11,7 +11,7 @@ body{
     display: flex;
     justify-content: center;
     align-items: center;
-    height: 100vh;
+    /* height: 100vh; */
 }
 .container{
     width: 80%;
@@ -20,7 +20,7 @@ body{
     text-align: center;
     color: #fff;
     font-family:sans-serif;
-    height: 70vh;
+    /* height: 70vh; */
     padding: 80px 0;
 }
 .content{
@@ -30,7 +30,7 @@ body{
 }
 
 .content h1{
-    font-size: 65px;
+    font-size: 4rem;
     font-weight: normal;
     margin-bottom: 20px;
 }
@@ -50,6 +50,7 @@ body{
 }
 
 .card{
+    width: 300px;
     text-align: left;
     padding: 20px;
     background-color: rgba(33, 41, 54);
@@ -75,12 +76,14 @@ margin-bottom: 16px;
 }
 
 .card .card-title h3{
-    font-size: 18px;
+    text-transform: capitalize;
+    font-size: 1em;
     margin-bottom: 18px;
+    font-weight: 600;
 }
 
 .card .card-title p{
-    font-size: 16px;
+    font-size: 0.8em;
     margin-bottom: 18px;
     color: #4f5562;
 }
@@ -88,4 +91,32 @@ margin-bottom: 16px;
 .card .card-img img{
     width: 100%;
     border-radius: 15px;
+}
+
+@media  screen and (max-width:576px) {
+    .container{
+    width: 100%;
+}
+    .content h1{
+        font-size: 1.5rem;
+    }
+    .card-box{
+          justify-content: center;
+        flex-direction: column;
+        padding: 0px;
+    }
+}
+@media screen and (min-width:576px) and (max-width: 992px){
+    .container{
+        width: 100%;
+        margin: 0 auto;
+    }
+    .card-box{
+        flex-wrap: wrap;
+        justify-content: center;
+        
+    }
+    .content h1{
+        font-size: 2.5rem;
+    }
 }
